@@ -1,0 +1,5 @@
+{
+  "name": "Dr Pepper | The One You Deserve",
+  "description": "Experience the unique 23 flavors of Dr Pepper. Explore our products, find your flavor personality, and join the Pepper Pack.",
+  "requestFramePermissions": ["geolocation"]
+}
